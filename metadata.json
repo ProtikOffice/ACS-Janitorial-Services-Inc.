@@ -1,0 +1,6 @@
+{
+  "name": "ACS Janitorial Services Inc.",
+  "description": "Professional commercial cleaning, office cleaning, janitorial, and deep cleaning services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
